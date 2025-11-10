@@ -1,0 +1,5 @@
+{
+  "name": "ViebAssest AI Agent",
+  "description": "An AI-powered code editor that allows users to create, manage, and edit projects with the help of a powerful AI agent. It features project management, a code editor, and an integrated AI chat and agent mode for various coding tasks.",
+  "requestFramePermissions": []
+}
